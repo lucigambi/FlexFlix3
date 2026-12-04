@@ -193,38 +193,44 @@
     }
   }, { threshold: .06 });
 
+  const chapterNumbers = new Map();
   const chapterRuns = new WeakMap();
   const chapterObserver = new IntersectionObserver(entries => {
     for (const { target, isIntersecting } of entries) {
-      if (!isIntersecting) continue;
-      const label = target.dataset.chapterLabel;
+      const { number, label } = chapterNumbers.get(target);
+      if (!isIntersecting) {
+        chapterRuns.delete(number);
+        number.textContent = label;
+        continue;
+      }
       const goal = Number(label);
       const run = {};
-      chapterRuns.set(target, run);
-      const start = performance.now();
-      const duration = 880;
-      const paint = number => { target.textContent = String(number).padStart(label.length, '0'); };
+      chapterRuns.set(number, run);
+      const start = performance.now() + 140;
+      const duration = 1100;
+      const paint = value => { number.textContent = String(value).padStart(label.length, '0'); };
       paint(0);
-      target.animate?.([
-        { opacity: .22, transform: 'translateY(7px)' },
+      number.animate?.([
+        { opacity: .3, transform: 'translateY(7px)' },
         { opacity: 1, transform: 'translateY(0)' }
       ], { duration: 440, easing: 'cubic-bezier(.2,.7,.24,1)' });
 
       function frame(now) {
-        if (chapterRuns.get(target) !== run) return;
-        const progress = Math.min(1, (now - start) / duration);
+        if (chapterRuns.get(number) !== run) return;
+        const progress = Math.max(0, Math.min(1, (now - start) / duration));
         paint(Math.floor(goal * progress));
         if (progress < 1) requestAnimationFrame(frame);
       }
       requestAnimationFrame(frame);
     }
-  }, { rootMargin: '0px 0px -16% 0px', threshold: .6 });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: .18 });
 
   for (const number of main.querySelectorAll('.chapter-number')) {
     const label = number.textContent.trim();
     if (!/^\d+$/.test(label)) continue;
-    number.dataset.chapterLabel = label;
-    chapterObserver.observe(number);
+    const heading = number.closest('.chapter-heading') ?? number;
+    chapterNumbers.set(heading, { number, label });
+    chapterObserver.observe(heading);
   }
 
   registerFigures();
