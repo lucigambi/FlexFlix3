@@ -228,11 +228,24 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
   display:inline-block;opacity:clamp(0,calc(var(--hero-characters,80) - var(--hero-char-index)),1);
   transform:translateY(calc((1 - clamp(0,var(--hero-characters,80) - var(--hero-char-index),1)) * .28em));
 }
-.hero-copy .hero-signoff-line{
-  margin:12px 0 0;font-size:clamp(.72rem,1.25vw,.94rem);
-  opacity:var(--hero-signoff-line,0);transform:translateY(calc((1 - var(--hero-signoff-line,0)) * 8px));
+.hero-label{margin:0;color:#c1d9e9;font-weight:750}
+.hero-description{
+  max-width:52ch;margin:18px 0 0;color:#d0e1ed;font-size:clamp(.93rem,1.25vw,1.1rem);line-height:1.5;
+  opacity:var(--hero-detail,1);transform:translateY(calc((1 - var(--hero-detail,1)) * 8px));
 }
-.hero-signoff-line span{color:#ffab7c}
+.hero-description strong{color:#fff}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero-actions a{
+  display:inline-grid;place-items:center;min-height:44px;padding:10px 16px;
+  color:#f4f8fb;border-radius:24px;font-size:.9rem;font-weight:750;text-align:center;text-decoration:none;
+}
+.hero-actions .hero-presentation{background:var(--spark);color:var(--ink)}
+.hero-actions .hero-listen{outline:1px solid #c8e0ef99;outline-offset:-1px;background:#10233b73}
+.hero-actions a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:670px){
+  .hero-copy .hero-actions{justify-content:center;margin:20px auto 0}
+  .hero-actions a{width:min(100%,360px)}
+}
 
 
 .hero-copy::before{
@@ -1096,7 +1109,7 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
 .site-socials a{width:34px;height:34px;display:grid;place-items:center;border:1px solid #7a9bb2;border-radius:50%}
 .site-footer-bottom{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 20px;margin-top:26px;padding-top:14px;border-top:1px solid #3b5670;color:#bed0df;font-size:.8rem}
 .site-footer-bottom p{margin:0}
-.site-menu-toggle,.hero-presentation{display:none}
+.site-menu-toggle{display:none}
 @media(max-width:900px){
   .site-header .site-shell{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px}
   .site-menu-toggle{
@@ -1129,14 +1142,7 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
     }
   }
   .site-header .site-presentation{display:none}
-  .site-opening>.hero{padding-bottom:76px}
-  .hero .hero-presentation{
-    position:absolute;z-index:2;bottom:16px;left:50%;transform:translateX(-50%);
-    display:grid;place-items:center;min-height:48px;width:min(calc(100% - 36px),360px);
-    padding:10px 16px;border-radius:24px;background:var(--spark);color:var(--ink);
-    font-size:.95rem;font-weight:750;text-align:center;text-decoration:none;
-  }
-  .hero-presentation:focus-visible{outline:2px solid #fff;outline-offset:4px}
+
 }
 @media(max-width:720px){.site-shell{width:calc(100% - 36px)}.site-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:360px){.site-footer-grid{grid-template-columns:1fr}}
@@ -1170,12 +1176,17 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
 
 <header class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-<h1 id="hero-title" aria-label="La IA multiplica las respuestas. La educación tiene que multiplicar las capacidades humanas.">
+<p class="eyebrow hero-label">Educación + Inteligencia Artificial</p>
+    <h1 id="hero-title" aria-label="La IA multiplica las respuestas. La educación tiene que multiplicar las capacidades humanas.">
       <span class="hero-statement hero-opening">La IA multiplica las respuestas.</span>
       <span class="hero-statement hero-story-setup">La educación tiene que</span>
       <span class="hero-reveal"><span class="hero-reveal-lead">multiplicar las</span> <span class="hero-emphasis"><span>capacidades</span> <span>humanas.</span></span></span>
     </h1>
-    <p class="eyebrow hero-signoff-line">Pensar primero. <span>IA después.</span></p>
+    <p class="hero-description">FlexFlix es una <strong>arquitectura de gobernanza pedagógica y cognitiva</strong> para la era de la IA. Programas curriculares con un método propio, PACCC™, en los que cada estudiante piensa primero y decide con <strong>criterio</strong> propio, el docente conduce y el sistema educativo mide lo que se aprende.</p>
+    <div class="hero-actions">
+      <a class="hero-presentation" href="#contacto">Solicitar una presentación</a>
+      <a class="hero-listen" href="#voces">Escuchar a estudiantes y docentes</a>
+    </div>
     <svg class="hero-signoff-cube" viewBox="-108 -103 211 206" aria-hidden="true" focusable="false"><use href="#hero-glass-piece"/></svg>
   </div>
   <div class="hero-stage" aria-hidden="true">
@@ -1277,7 +1288,7 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
       </g>
     </defs></svg>
 
-  <a class="hero-presentation" href="#contacto">Solicitar una presentación</a>
+
 </header>
 </div>
 
@@ -2161,8 +2172,8 @@ function drawHero(time) {
   const flare = easeIn(payoffStart, .09) * (1 - easeIn(payoffStart + .12, .48));
   hero.style.setProperty('--hero-connection-flare', flare);
   hero.style.setProperty('--hero-characters', Math.min(characterCount,Math.max(0,time - .12) * 21));
-  const tagline = easeIn(7.5, .55);
-  hero.style.setProperty('--hero-signoff-line', tagline);
+  const detail = easeIn(6.85, .7);
+  hero.style.setProperty('--hero-detail', detail);
   hero.style.setProperty('--hero-hair-lights', easeIn(2.4, 2.2));
 }
 
