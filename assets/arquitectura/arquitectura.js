@@ -94,7 +94,7 @@
     '.results-kpis b', '.results-tcard small', '.results-tcard p',
     '.results-pok-heading b', '.results-pok-description span', '.teaching-stat strong',
     '.teaching-stat p', '.history-lead', '.milestone-copy p', '.challenge-grid p',
-    '.chapter-number', '.teaching-step'
+    '.teaching-step'
   ];
   const counts = new Map();
 
@@ -192,6 +192,40 @@
       ], { duration: 800, easing: 'cubic-bezier(.25,.73,.24,1)' });
     }
   }, { threshold: .06 });
+
+  const chapterRuns = new WeakMap();
+  const chapterObserver = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      const label = target.dataset.chapterLabel;
+      const goal = Number(label);
+      const run = {};
+      chapterRuns.set(target, run);
+      const start = performance.now();
+      const duration = 880;
+      const paint = number => { target.textContent = String(number).padStart(label.length, '0'); };
+      paint(0);
+      target.animate?.([
+        { opacity: .22, transform: 'translateY(7px)' },
+        { opacity: 1, transform: 'translateY(0)' }
+      ], { duration: 440, easing: 'cubic-bezier(.2,.7,.24,1)' });
+
+      function frame(now) {
+        if (chapterRuns.get(target) !== run) return;
+        const progress = Math.min(1, (now - start) / duration);
+        paint(Math.floor(goal * progress));
+        if (progress < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+  }, { rootMargin: '0px 0px -16% 0px', threshold: .6 });
+
+  for (const number of main.querySelectorAll('.chapter-number')) {
+    const label = number.textContent.trim();
+    if (!/^\d+$/.test(label)) continue;
+    number.dataset.chapterLabel = label;
+    chapterObserver.observe(number);
+  }
 
   registerFigures();
   counts.forEach((_, counter) => observer.observe(counter));
