@@ -486,32 +486,9 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
   .definition-roles li:nth-child(2) .definition-role-arrow{animation-delay:.12s}
   .definition-roles li:nth-child(3) .definition-role-arrow{animation-delay:.24s}
 
-.definition-table-frame{overflow:auto;border-radius:14px;background:#f4f8fa}
-.definition-table-frame:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.definition-table{width:100%;min-width:620px;border-collapse:collapse;font-size:.88rem}
-.definition-table th,.definition-table td{padding:12px 14px;text-align:center}
-.definition-table thead{background:var(--ink);color:#fff}
-.definition-table th:first-child{text-align:left}
-.definition-table tbody th{font-weight:550}
-.definition-table tbody tr:nth-child(even){background:#fff}
-.definition-table thead th:last-child{background:linear-gradient(158deg,#ff955f,var(--spark));color:#fff}
-.definition-table tbody td:last-child{background:#fff0e8;color:#8b300c;font-weight:750}
-.definition-legend{color:var(--muted);font-size:.77rem;text-align:right;margin:8px 0 0}
 
-.definition-legend{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:6px 16px}
-.definition-legend>span{display:inline-flex;align-items:center;gap:5px}
-.comparison-status{position:relative;display:inline-grid;place-items:center;width:21px;height:21px;border-radius:50%;vertical-align:middle;color:#315b75}
-.comparison-status::after{content:"";display:block}
-.comparison-status--yes{background:#dcecf5}
-.comparison-status--yes::after{width:8px;height:4px;border:solid currentColor;border-width:0 0 2px 2px;transform:translateY(-1px) rotate(-45deg)}
-.comparison-status--partial{background:#e6f0f6}
-.comparison-status--partial::after{width:10px;height:10px;border:1px solid currentColor;border-radius:50%;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
-.comparison-status--no::after{width:8px;height:2px;border-radius:2px;background:#9bb1bf}
-.definition-table td:last-child .comparison-status--yes{background:#f49b70;color:#fff}
-.comparison-row-number{display:inline-block;margin-inline-end:9px;padding-inline-end:8px;border-inline-end:1px solid #c4d6e0;color:#718a9c;font-size:.74em;font-weight:650;font-variant-numeric:tabular-nums;line-height:1.15}
-.definition-legend .comparison-status{width:17px;height:17px}
 .definition .question-row{margin-bottom:0}
-@media(max-width:740px){.definition-cards{grid-template-columns:1fr}.definition-inner{width:calc(100% - 36px)}.definition-table th,.definition-table td{padding:10px}}
+@media(max-width:740px){.definition-cards{grid-template-columns:1fr}.definition-inner{width:calc(100% - 36px)}}
 
 .flexclass{position:relative;isolation:isolate;background:#f5f8fb;color:var(--ink)}
 .flexclass-inner{width:min(1120px,calc(100% - 48px));margin-inline:auto}
@@ -1596,21 +1573,6 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
         <p>El estudiante piensa antes de delegar, y se mide con IDCA cómo crecen sus capacidades.</p>
       </article>
     </div>
-    <div class="definition-table-frame" tabindex="0" role="region" aria-label="Comparación de herramientas educativas">
-      <table class="definition-table" aria-describedby="definition-legend">
-        <thead><tr><th scope="col">Qué resuelve</th><th scope="col">Chatbot general</th><th scope="col">Plataforma de contenidos</th><th scope="col">Sistema de gestión</th><th scope="col">FlexFlix</th></tr></thead>
-        <tbody>
-          <tr><th scope="row"><span class="comparison-row-number" aria-hidden="true">01</span>Sigue la consigna curricular</th><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--yes" role="img" aria-label="Lo resuelve"></span></td></tr>
-          <tr><th scope="row"><span class="comparison-row-number" aria-hidden="true">02</span>Pregunta antes de responder</th><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--yes" role="img" aria-label="Lo resuelve"></span></td></tr>
-          <tr><th scope="row"><span class="comparison-row-number" aria-hidden="true">03</span>Contenido curado y curricular</th><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--yes" role="img" aria-label="Lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--yes" role="img" aria-label="Lo resuelve"></span></td></tr>
-          <tr><th scope="row"><span class="comparison-row-number" aria-hidden="true">04</span>Guía el proceso de la clase</th><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--yes" role="img" aria-label="Lo resuelve"></span></td></tr>
-          <tr><th scope="row"><span class="comparison-row-number" aria-hidden="true">05</span>Deja evidencia del aprendizaje</th><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--partial" role="img" aria-label="En parte"></span></td><td><span class="comparison-status comparison-status--yes" role="img" aria-label="Lo resuelve"></span></td></tr>
-          <tr><th scope="row"><span class="comparison-row-number" aria-hidden="true">06</span>Gestiona usuarios, cursos y entregas</th><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--yes" role="img" aria-label="Lo resuelve"></span></td><td><span class="comparison-status comparison-status--yes" role="img" aria-label="Lo resuelve"></span></td></tr>
-          <tr><th scope="row"><span class="comparison-row-number" aria-hidden="true">07</span>Forma y acompaña al docente</th><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--no" role="img" aria-label="No lo resuelve"></span></td><td><span class="comparison-status comparison-status--yes" role="img" aria-label="Lo resuelve"></span></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="definition-legend" id="definition-legend"><span><i class="comparison-status comparison-status--yes" aria-hidden="true"></i>Lo resuelve</span><span><i class="comparison-status comparison-status--partial" aria-hidden="true"></i>En parte</span><span><i class="comparison-status comparison-status--no" aria-hidden="true"></i>No lo resuelve</span></p>
     <div class="question-row">
       <svg class="question-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Z"/>
         <path class="question-arrow-pointer" d="M173.66,122.34a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32-11.32L148.69,136H88a8,8,0,0,1,0-16h60.69l-18.35-18.34a8,8,0,0,1,11.32-11.32Z"/></svg>
