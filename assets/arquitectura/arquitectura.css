@@ -211,11 +211,8 @@
 #arquitectura h2>span{color:var(--spark)}
 #arquitectura .architecture-next{color:#bde6fa}
 @media(max-width:580px){#arquitectura{padding-inline:18px}}
-@media(prefers-reduced-motion:reduce){
-  #arquitectura *,#arquitectura *::before,#arquitectura *::after{animation:none!important;transition:none!important}
-  #arquitectura .architecture-enter .architecture-layer{opacity:1}
-}
-@media(prefers-reduced-motion:no-preference){
+
+
   .motion-bars-ready .teaching-chart span::before,.motion-bars-ready .results-scale-track i{transform:scaleX(0);transform-origin:left}
   .motion-bars-ready.results-chart i{transform:scaleY(0);transform-origin:bottom}
   .motion-bars-ready.motion-bars-visible .teaching-chart span::before,
@@ -223,7 +220,7 @@
   .motion-bars-ready.motion-bars-visible.results-chart i{
     transform:none;transition:transform .85s cubic-bezier(.2,.7,.2,1) var(--motion-delay,0ms);
   }
-}
+
 #arquitectura .architecture-heading{margin:0 0 clamp(28px,5vw,62px)}
 #arquitectura .architecture-heading>.eyebrow{color:#8fd6ef;margin:0 0 16px}
 #arquitectura .architecture-heading h2{max-width:28ch;margin:0 0 16px;font-size:clamp(2rem,5.2vw,4.75rem)}

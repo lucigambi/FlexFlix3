@@ -43,7 +43,7 @@
       layer.style.overflow = '';
       animations.delete(layer);
     };
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !layer.animate) { finish(); return; }
+    if (!layer.animate) { finish(); return; }
     layer.style.overflow = 'hidden';
     const animation = layer.animate([{height: `${from}px`}, {height: `${to}px`}], {
       duration: 500, easing: 'cubic-bezier(.22,.85,.2,1)'
@@ -83,7 +83,6 @@
 (() => {
   const main = document.querySelector('main');
   if (!main || !('IntersectionObserver' in window)) return;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const cardGroups = [
     '.definition-cards', '.challenge-grid', '.criterion-track', '.teaching-route',
     '.programs-track', '.milestones-grid', '.rollout-route', '.results-terrs',
@@ -151,7 +150,7 @@
     const scale = 10 ** decimals;
     const start = performance.now() + delay;
     function tick(now) {
-      if (reduced.matches || now - start >= 1250) {
+      if (now - start >= 1250) {
         visual.textContent = original;
         return;
       }
@@ -176,7 +175,6 @@
         target.classList.add('motion-bars-visible');
         continue;
       }
-      if (reduced.matches) continue;
       if (counts.has(target)) {
         countUp(counts.get(target), 70);
         continue;
