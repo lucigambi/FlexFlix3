@@ -89,9 +89,9 @@
     '.results-kpis', '.results-grid', '.results-evg', '.press-cols', '.trust-ley',
     '.trust-chk', '.privacy-pal-cards', '.history-track', '.history-awards', '.horizon-pillars'
   ];
-  const chartSelector = '.teaching-chart, .results-chart, .results-scale';
+  const chartSelector = '.teaching-chart, .results-chart';
   const numberGroups = [
-    '.results-kpis b', '.results-tcard small', '.results-tcard p', '.results-scale-row b',
+    '.results-kpis b', '.results-tcard small', '.results-tcard p',
     '.results-pok-heading b', '.results-pok-description span', '.teaching-stat strong',
     '.teaching-stat p', '.history-lead', '.milestone-copy p', '.challenge-grid p',
     '.chapter-number', '.teaching-step'
@@ -198,7 +198,7 @@
   cards.forEach((_, card) => observer.observe(card));
   headings.forEach(heading => observer.observe(heading));
   main.querySelectorAll(chartSelector).forEach(chart => {
-    const bars = chart.querySelectorAll('.teaching-chart > li, .results-scale-row, .results-chart > i');
+    const bars = chart.querySelectorAll('.teaching-chart > li, .results-chart > i');
     bars.forEach((bar, index) => bar.style.setProperty('--motion-delay', `${index * 105}ms`));
     chart.classList.add('motion-bars-ready');
     observer.observe(chart);

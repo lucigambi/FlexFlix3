@@ -813,13 +813,8 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
 .impact .results-lead{max-width:68ch}
 .impact p,.impact cite,.impact .results-pok span,.impact .results-kpis span{color:#cee0ed}
 .impact a{text-underline-offset:3px;overflow-wrap:anywhere}
-.results-hed,.results-programs,.results-off,.results-pok,.results-chart{background:#18314a;border-radius:14px;padding:clamp(14px,2.2vw,24px)}
-.results-hed{margin:28px 0 16px}
-.results-scale{display:grid;gap:6px;margin-top:12px}
-.results-scale-row,.results-scale-axis{display:grid;grid-template-columns:6.8rem minmax(0,1fr) 2.2rem;gap:8px;align-items:center;font-size:.8rem}
-.results-scale-axis{display:flex;justify-content:space-between;flex-wrap:wrap;color:#b8d8ea}
-.results-scale-track{height:5px;background:#415e77;border-radius:8px}
-.results-scale-track i{display:block;width:var(--value);height:100%;background:var(--spark);border-radius:inherit}
+.results-programs,.results-off,.results-pok,.results-chart{background:#18314a;border-radius:14px;padding:clamp(14px,2.2vw,24px)}
+
 .impact .results-note,.impact cite{font-size:.8rem}
 .results-terrs,.results-kpis,.results-evg,.results-g2{display:grid;gap:12px}
 .results-terrs,.results-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -1164,8 +1159,17 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
 @media(max-width:720px){.site-shell{width:calc(100% - 36px)}.site-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:360px){.site-footer-grid{grid-template-columns:1fr}}
 </style>
-  <link rel="stylesheet" href="assets/arquitectura/arquitectura.css?v=motion2">
-  <script src="assets/arquitectura/arquitectura.js?v=motion2" defer></script>
+<style>
+@media(max-width:740px){
+  :root{--paper:#d9eaf5;--mobile-sky:#d7e8f4;--mobile-sky-card:#dfedf7}
+  .press-section,.privacy-pal,.contact-section,.flexclass{background-color:var(--mobile-sky)}
+  .definition-card:not(.definition-decision),.programs-support,.rollout-step,.rollout-audience,
+  .evolution-changes li span:not(.evolution-arrow){background-color:var(--mobile-sky-card)}
+  .flexclass-contexts article{background-color:#fff}
+}
+</style>
+  <link rel="stylesheet" href="assets/arquitectura/arquitectura.css?v=motion3">
+  <script src="assets/arquitectura/arquitectura.js?v=motion3" defer></script>
   <script src="assets/paccc.js" defer></script>
 </head>
 <body>
@@ -1855,16 +1859,6 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
   </div>
 
 </div>
-  <div class="results-hed">
-    <b>Mejora de aprendizaje · g de Hedges</b>
-    <div class="results-scale" role="img" aria-label="g de Hedges: Buenos Aires 0,76; Mendoza 0,77; San Juan 0,78; Entre Ríos 0,90. Escala de 0 a 1.">
-    <div class="results-scale-row" style="--value:76%;--delay:0ms"><span>Buenos Aires</span><div class="results-scale-track"><i></i></div><b>0,76</b></div>
-    <div class="results-scale-row" style="--value:77%;--delay:120ms"><span>Mendoza</span><div class="results-scale-track"><i></i></div><b>0,77</b></div>
-    <div class="results-scale-row" style="--value:78%;--delay:240ms"><span>San Juan</span><div class="results-scale-track"><i></i></div><b>0,78</b></div>
-    <div class="results-scale-row" style="--value:90%;--delay:360ms"><span>Entre Ríos</span><div class="results-scale-track"><i></i></div><b>0,90</b></div>
-    <div class="results-scale-axis" aria-hidden="true"><span>0</span><span>0,5 · efecto medio</span><span>0,8 · efecto grande</span><span>1,0</span></div>
-    </div><p class="results-note">Mendoza 0,77 · San Juan 0,78 · Buenos Aires 0,76 · Entre Ríos 0,90. El resultado no implica por sí solo atribución causal exclusiva.</p>
-  </div>
   <div class="results-programs">
   <div class="results-terrs">
     <div class="results-tcard"><div class="results-im"><img src="assets/imagenes/resultados-mendoza.webp" width="832" height="466" alt="" loading="lazy" decoding="async"></div><div class="results-bd"><small>Mendoza · 0,77 g</small><h3>Mendoza Aumentada</h3><p>80.000+ estudiantes en 260+ escuelas de los 18 departamentos. 500 Operadores IA certificados en 2026.</p><div class="results-lk"><a href="https://mendozaaumentada.ai/" target="_blank" rel="noopener">mendozaaumentada.ai ↗</a><a href="https://www.senadomendoza.gob.ar/reconocen-al-programa-mendoza-aumentada-que-ya-alcanza-a-mas-de-80-mil-estudiantes/" target="_blank" rel="noopener">Nota oficial · Senado ↗</a></div></div></div>
