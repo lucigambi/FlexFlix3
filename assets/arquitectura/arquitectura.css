@@ -214,10 +214,7 @@
 
 
   .motion-bars-ready .teaching-chart span::before{transform:scaleX(0);transform-origin:left}
-  .motion-bars-ready.results-chart i{transform:scaleY(0);transform-origin:bottom}
-  .motion-bars-ready.motion-bars-visible .teaching-chart span::before,
-
-  .motion-bars-ready.motion-bars-visible.results-chart i{
+  .motion-bars-ready.motion-bars-visible .teaching-chart span::before{
     transform:none;transition:transform .85s cubic-bezier(.2,.7,.2,1) var(--motion-delay,0ms);
   }
 

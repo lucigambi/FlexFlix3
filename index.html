@@ -806,17 +806,17 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
 .impact{position:relative;isolation:isolate;background:var(--ink);color:#fff;padding-block:clamp(46px,7vw,94px)}
 .impact .results-wrap{width:min(1120px,calc(100% - 48px));margin:auto}
 .impact .chapter-heading{--chapter-tone:#aac8d9}
-.impact .eyebrow,.impact .results-eb,.impact .results-bd small{color:#b8d8ea;font-weight:750}
+.impact .eyebrow,.impact .results-bd small{color:#b8d8ea;font-weight:750}
 .impact .section-title{font-size:clamp(2.15rem,5vw,4.6rem);max-width:26ch;line-height:1.04}
 .impact .section-title span{display:inline}
 .impact .results-hl,.impact a,.impact .results-kpis b,.impact .results-pok>b{color:var(--spark)}
 .impact .results-lead{max-width:68ch}
 .impact p,.impact cite,.impact .results-pok span,.impact .results-kpis span{color:#cee0ed}
 .impact a{text-underline-offset:3px;overflow-wrap:anywhere}
-.results-programs,.results-off,.results-pok,.results-chart{background:#18314a;border-radius:14px;padding:clamp(14px,2.2vw,24px)}
+.results-programs,.results-off,.results-pok{background:#18314a;border-radius:14px;padding:clamp(14px,2.2vw,24px)}
 
-.impact .results-note,.impact cite{font-size:.8rem}
-.results-terrs,.results-kpis,.results-evg,.results-g2{display:grid;gap:12px}
+.impact cite{font-size:.8rem}
+.results-terrs,.results-kpis,.results-g2{display:grid;gap:12px}
 .results-terrs,.results-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
 .results-tcard{overflow:hidden;border-radius:11px;background:#203e59;display:flex;flex-direction:column}
 .results-im img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
@@ -830,15 +830,8 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
 .results-kpis b,.results-pok>b{font-size:clamp(1.4rem,3vw,2.5rem);line-height:1.15}
 .results-kpis span{font-size:.84rem}
 .results-mt2{margin:clamp(32px,5vw,64px) 0 12px}
-.results-evp,.results-evg,.results-g2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.results-evp{display:grid;align-items:center;gap:24px}
-.results-evp h3,.impact h3.results-mt2{font-size:clamp(1.55rem,3.4vw,2.65rem);line-height:1.1}
-.results-evp h3{margin:8px 0}
-.results-evg div{display:grid;background:#203e59;border-radius:10px;padding:11px}
-.results-evg span{color:#cee0ed;font-size:.84rem}
-.results-chart{height:184px;display:flex;align-items:end;gap:9px;padding-bottom:30px}
-.results-chart i{position:relative;flex:1;height:var(--height);background:linear-gradient(#ff9e68,var(--spark));border-radius:6px 6px 0 0}
-.results-chart em{position:absolute;bottom:-20px;width:100%;text-align:center;font-size:.72rem;font-style:normal;color:#cee0ed}
+.results-g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.impact h3.results-mt2{font-size:clamp(1.55rem,3.4vw,2.65rem);line-height:1.1}
 .results-off{margin:0}
 .results-off cite{display:block;font-style:normal;margin-top:12px}
 .results-resp{display:flex;flex-wrap:wrap;gap:8px 16px;margin:15px 0;font-size:.86rem}
@@ -846,7 +839,7 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
 .results-pok div{flex:1 1 260px}
 .results-pok span{display:block;font-size:.9rem}
 @media(max-width:860px){.results-terrs,.results-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.impact .results-wrap{width:calc(100% - 36px)}.results-evp,.results-g2{grid-template-columns:1fr}}
+@media(max-width:620px){.impact .results-wrap{width:calc(100% - 36px)}.results-g2{grid-template-columns:1fr}}
 @media(max-width:480px){.results-terrs{grid-template-columns:1fr}}
 
 .results-intro{margin-bottom:clamp(22px,4vw,48px)}
@@ -1162,8 +1155,8 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
   .flexclass-contexts article{background-color:#fff}
 }
 </style>
-  <link rel="stylesheet" href="assets/arquitectura/arquitectura.css?v=motion3">
-  <script src="assets/arquitectura/arquitectura.js?v=motion5" defer></script>
+  <link rel="stylesheet" href="assets/arquitectura/arquitectura.css?v=motion6">
+  <script src="assets/arquitectura/arquitectura.js?v=motion6" defer></script>
   <script src="assets/paccc.js" defer></script>
 </head>
 <body>
@@ -1864,16 +1857,6 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
     <div><b>120.000+</b><span>estudiantes activos</span></div><div><b>500K+</b><span>alcanzados desde 2023</span></div><div><b>10.000+</b><span>docentes formados</span></div><div><b>35.831</b><span>credenciales blockchain emitidas</span></div>
   </div>
 
-  </div>
-  <div class="results-evp results-mt2">
-    <div>
-      <span class="results-eb">IDCA · Índice de Desarrollo Cognitivo Aumentado</span>
-      <h3>Del proceso <span class="results-hl">al progreso.</span></h3>
-      <p>El uso no prueba aprendizaje. IDCA sigue criterio, capacidad de preguntar, creatividad y autonomía en el tiempo.</p>
-      <div class="results-evg"><div><b>Pre / post</b><span>Cambios entre evaluaciones</span></div><div><b>Rúbricas</b><span>Calidad del razonamiento</span></div><div><b>Portafolio</b><span>Producciones del recorrido</span></div><div><b>Trayectoria</b><span>Continuidad en el tiempo</span></div></div>
-      <p>En Mendoza Aumentada, los mayores avances se registran en los estudiantes que partían con menos oportunidades.</p>
-    </div>
-    <div><div class="results-chart" role="img" aria-label="Esquema ilustrativo de progreso desde Pre hasta Post. No representa resultados reales."><i style="--height:38%"><em>Pre</em></i><i style="--height:52%"><em>T1</em></i><i style="--height:61%"><em>T2</em></i><i style="--height:72%"><em>T3</em></i><i style="--height:86%"><em>Post</em></i></div><p class="results-note">Esquema ilustrativo. No representa resultados reales.</p></div>
   </div>
 
   </div>
