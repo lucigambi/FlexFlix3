@@ -87,7 +87,7 @@
     '.definition-cards', '.challenge-grid', '.criterion-track', '.teaching-route',
     '.programs-track', '.milestones-grid', '.rollout-route', '.results-terrs',
     '.results-kpis', '.results-grid', '.press-cols', '.trust-ley',
-    '.trust-chk', '.privacy-pal-cards', '.history-track', '.history-awards', '.horizon-pillars'
+    '.privacy-pal-cards', '.history-track', '.history-awards', '.horizon-pillars'
   ];
   const chartSelector = '.teaching-chart';
   const numberGroups = [
@@ -166,7 +166,7 @@
   for (const group of main.querySelectorAll(cardGroups.join(','))) {
     [...group.children].forEach((item, index) => cards.set(item, Math.min(index, 6) * 85));
   }
-  const headings = main.querySelectorAll('section h2[id], .results-voices-band h3, .trust-mt2');
+  const headings = main.querySelectorAll('section h2[id], .results-voices-band h3');
   const observer = new IntersectionObserver((entries, watching) => {
     for (const { target, isIntersecting } of entries) {
       if (!isIntersecting) continue;

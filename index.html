@@ -960,22 +960,17 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
 .trust-pal .section-title span{display:inline}
 .trust-hl{color:var(--spark)}
 .trust-lead{max-width:50ch}
-.trust-ley,.trust-chk{display:grid;gap:10px;margin-top:clamp(22px,4vw,38px)}
+.trust-ley{display:grid;gap:10px;margin-top:clamp(22px,4vw,38px)}
 .trust-ley{grid-template-columns:repeat(5,minmax(0,1fr))}
 .trust-ley>div{display:flex;flex-direction:column;gap:7px;padding:15px;background:#19344deF;border-radius:12px}
 .trust-ley small{color:#b8d8ea;font-weight:750;text-transform:uppercase;letter-spacing:.06em;font-size:.69rem}
 .trust-ley b{line-height:1.25}
-.trust-ley span,.trust-chk span{font-size:.88rem;color:#caddeb}
+.trust-ley span{font-size:.88rem;color:#caddeb}
 .trust-ok{margin-top:auto;padding-top:5px;color:var(--spark);font-size:.76rem;font-weight:700;font-style:normal}
-.trust-mt2{margin:clamp(34px,6vw,73px) 0 0;font-size:clamp(1.5rem,3.5vw,2.85rem);line-height:1.13}
-.trust-chk{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;margin-top:18px}
-.trust-chk>div{background:#f4f8fb;color:var(--ink);border-radius:11px;padding:12px;display:grid;place-items:center;text-align:center}
-.trust-chk b{display:block;text-transform:uppercase;font-size:.79rem;letter-spacing:.04em;margin-bottom:4px}
-.trust-chk span{color:var(--muted);display:block}
 .trust-pal .question-row{margin-bottom:0}
-@media(max-width:880px){.trust-ley{grid-template-columns:repeat(3,minmax(0,1fr))}.trust-chk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:880px){.trust-ley{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:620px){.trust-pal .trust-wrap{width:calc(100% - 36px)}.trust-backdrop{height:340px;background-position:right top}.trust-pal .chapter-heading{padding-top:190px}.trust-pal .section-title{max-width:none}.trust-ley{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:380px){.trust-ley,.trust-chk{grid-template-columns:1fr}}
+@media(max-width:380px){.trust-ley{grid-template-columns:1fr}}
 
 .privacy-pal{background:#eaf3f9;color:var(--ink);padding-block:clamp(45px,7vw,94px)}
 .privacy-pal-inner{width:min(1120px,calc(100% - 48px));margin:auto}
@@ -1156,7 +1151,7 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
 }
 </style>
   <link rel="stylesheet" href="assets/arquitectura/arquitectura.css?v=motion6">
-  <script src="assets/arquitectura/arquitectura.js?v=motion6" defer></script>
+  <script src="assets/arquitectura/arquitectura.js?v=motion7" defer></script>
   <script src="assets/paccc.js" defer></script>
 </head>
 <body>
@@ -1967,19 +1962,6 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:12px}
     <div><small>Protección de datos</small><b>Datos bajo control de la política educativa.</b><span>Gobernados por cada jurisdicción.</span><em class="trust-ok">✓ FlexFlix lo cumple</em></div>
     <div><small>Gradualidad</small><b>Programas para cada etapa.</b><span>Primaria, secundaria y terminalidad.</span><em class="trust-ok">✓ FlexFlix lo cumple</em></div>
   </div>
-  <h3 class="trust-mt2">Qué pedirle a una IA educativa <span class="trust-hl">antes de firmar un convenio.</span></h3>
-  <div class="trust-chk">
-    <div class=""><div><b>Soberanía pedagógica</b><span>Docentes y ministerio deciden cómo se enseña.</span></div></div>
-    <div class=""><div><b>Soberanía cognitiva</b><span>Los estudiantes no delegan el pensamiento.</span></div></div>
-    <div class=""><div><b>Liderazgo docente</b><span>En lugar de un algoritmo que decide el camino.</span></div></div>
-    <div class=""><div><b>Recorrido equitativo</b><span>Que llegue a todas las escuelas.</span></div></div>
-    <div class=""><div><b>Conocimiento</b><span>Y no solo respuestas.</span></div></div>
-    <div class=""><div><b>El arte de preguntar</b><span>Punto de partida del aprendizaje.</span></div></div>
-    <div class=""><div><b>Criterio propio</b><span>Pensamiento crítico.</span></div></div>
-    <div class=""><div><b>Capacidad de crear</b><span>Algo nuevo.</span></div></div>
-  </div>
-  <div class="question-row"><svg class="question-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Z"/>
-        <path class="question-arrow-pointer" d="M173.66,122.34a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32-11.32L148.69,136H88a8,8,0,0,1,0-16h60.69l-18.35-18.34a8,8,0,0,1,11.32-11.32Z"/></svg><p class="question">Si la respuesta a la mayoría es no, <span class="trust-hl">lo que se está comprando es acceso, no educación.</span></p></div>
 </div></section>
 
 <section class="privacy-pal" id="privacidad" aria-labelledby="privacidad-titulo">
